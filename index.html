@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KIWIISTORE.ID - Top Up Game Tercepat & Terpercaya</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        darkBg: '#09090b',
+                        darkCard: '#141416',
+                        brandLime: '#84cc16',
+                        brandNeon: '#a3e635'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { background-color: #09090b; color: #f4f4f5; }
+        .custom-scroll::-webkit-scrollbar { width: 6px; }
+        .custom-scroll::-webkit-scrollbar-thumb { background: #27272a; border-radius: 10px; }
+    </style>
+</head>
+<body class="font-sans antialiased custom-scroll">
+
+    <!-- NAVBAR -->
+    <nav class="border-b border-zinc-800 bg-darkCard/80 backdrop-blur-md sticky top-0 z-40">
+        <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+            <div class="flex items-center gap-2">
+                <div class="bg-brandLime text-darkBg w-8 h-8 rounded-lg flex items-center justify-center font-extrabold text-xl">K</div>
+                <span class="text-xl font-extrabold tracking-wider bg-gradient-to-r from-white to-zinc-400 bg-clip-text text-transparent">KIWIISTORE<span class="text-brandLime">.ID</span></span>
+            </div>
+            <div class="flex items-center gap-4 text-sm font-semibold text-zinc-400">
+                <a href="#" class="hover:text-brandLime transition-colors"><i class="fa-solid fa-house mr-1"></i> Home</a>
+                <a href="#" class="hover:text-brandLime transition-colors"><i class="fa-solid fa-magnifying-glass mr-1"></i> Lacak Pesanan</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO BANNER -->
+    <div class="max-w-6xl mx-auto px-4 mt-6">
+        <div class="bg-gradient-to-r from-zinc-900 via-purple-950 to-zinc-900 border border-zinc-800 rounded-2xl p-6 md:p-10 flex flex-col md:flex-row items-center justify-between gap-6 shadow-xl">
+            <div>
+                <span class="bg-brandLime/10 text-brandNeon text-xs font-bold px-3 py-1 rounded-full uppercase tracking-widest">Promo Terbatas</span>
+                <h1 class="text-2xl md:text-4xl font-extrabold mt-3 leading-tight text-white">Push Rank Lancar,<br>Top Up Gak Pake Ribet!</h1>
+                <p class="text-zinc-400 text-sm mt-2">Proses otomatis 1 detik mendarat langsung ke akun lu. Terpercaya dan legal 100%.</p>
+            </div>
+            <div class="flex gap-3 text-center">
+                <div class="bg-darkCard p-4 rounded-xl border border-zinc-800 min-w-[100px]">
+                    <div class="text-2xl font-bold text-brandLime">Instant</div>
+                    <div class="text-xs text-zinc-500 mt-1">1 Detik Proses</div>
+                </div>
+                <div class="bg-darkCard p-4 rounded-xl border border-zinc-800 min-w-[100px]">
+                    <div class="text-2xl font-bold text-white">24/7</div>
+                    <div class="text-xs text-zinc-500 mt-1">Sistem Otomatis</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- MAIN CONTAINER -->
+    <main class="max-w-6xl mx-auto px-4 py-8 grid grid-cols-1 lg:grid-cols-3 gap-8">
+        
+        <!-- COLUMN LEFT: SELECT GAME & USER ID -->
+        <div class="lg:col-span-1 flex flex-col gap-6">
+            <!-- STEP 1: PILIH GAME -->
+            <div class="bg-darkCard border border-zinc-800 rounded-xl p-5 shadow-lg">
+                <div class="flex items-center gap-3 mb-4">
+                    <div class="w-7 h-7 rounded-full bg-brandLime text-darkBg font-bold flex items-center justify-center text-sm">1</div>
+                    <h2 class="text-lg font-bold text-white">Pilih Game Favorit</h2>
+                </div>
+                <div class="grid grid-cols-2 gap-3" id="game-container">
+                    <!-- Games dynamically rendered via JS -->
+                </div>
+            </div>
+
+            <!-- STEP 2: INPUT ID -->
+            <div class="bg-darkCard border border-zinc-800 rounded-xl p-5 shadow-lg">
+                <div class="flex items-center gap-3 mb-4">
+                    <div class="w-7 h-7 rounded-full bg-brandLime text-darkBg font-bold flex items-center justify-center text-sm">2</div>
+                    <h2 class="text-lg font-bold text-white">Data Akun</h2>
+                </div>
+                <div class="flex flex-col gap-3">
+                    <label class="text-xs font-semibold text-zinc-400">Masukkan User ID & Zone ID</label>
+                    <div class="flex gap-2">
+                        <input type="text" id="user-id" placeholder="User ID" class="w-full bg-zinc-900 border border-zinc-800 rounded-lg px-4 py-2.5 text-sm font-semibold text-white focus:outline-none focus:border-brandLime transition-colors">
+                        <input type="text" id="zone-id" placeholder="(Zone)" class="w-1/3 bg-zinc-900 border border-zinc-800 rounded-lg px-3 py-2.5 text-sm font-semibold text-white text-center focus:outline-none focus:border-brandLime transition-colors">
+                    </div>
+                    <p class="text-[11px] text-zinc-500 italic">*Contoh untuk Mobile Legends: 12345678 (2134)</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- COLUMN RIGHT: NOMINAL & PAYMENT METHOD -->
+        <div class="lg:col-span-2 flex flex-col gap-6">
+            <!-- STEP 3: PILIH NOMINAL -->
+            <div class="bg-darkCard border border-zinc-800 rounded-xl p-5 shadow-lg">
+                <div class="flex items-center gap-3 mb-4">
+                    <div class="w-7 h-7 rounded-full bg-brandLime text-darkBg font-bold flex items-center justify-center text-sm">3</div>
+                    <h2 class="text-lg font-bold text-white">Pilih Nominal <span id="selected-game-label" class="text-brandLime">Game</span></h2>
+                </div>
+                <div class="grid grid-cols-2 sm:grid-cols-3 gap-3" id="nominal-container">
+                    <!-- Nominals dynamically rendered via JS -->
+                </div>
+            </div>
+
+            <!-- STEP 4: METODE PEMBAYARAN -->
+            <div class="bg-darkCard border border-zinc-800 rounded-xl p-5 shadow-lg">
+                <div class="flex items-center gap-3 mb-4">
+                    <div class="w-7 h-7 rounded-full bg-brandLime text-darkBg font-bold flex items-center justify-center text-sm">4</div>
+                    <h2 class="text-lg font-bold text-white">Metode Pembayaran</h2>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-3" id="payment-container">
+                    <!-- Payments dynamically rendered via JS -->
+                </div>
+            </div>
+
+            <!-- STEP 5: CHECKOUT BUTTON -->
+            <div class="bg-darkCard border border-zinc-800 rounded-xl p-5 shadow-lg flex flex-col sm:flex-row items-center justify-between gap-4">
+                <div>
+                    <div class="text-xs text-zinc-400 font-semibold">Total Pembayaran:</div>
+                    <div class="text-2xl font-black text-brandLime" id="total-checkout-display">Rp 0</div>
+                </div>
+                <button onclick="handleCheckout()" class="w-full sm:w-auto bg-brandLime hover:bg-brandNeon text-darkBg font-extrabold px-8 py-3.5 rounded-xl transition-all duration-200 shadow-lg shadow-brandLime/20 transform active:scale-95 flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-bolt"></i> Beli Sekarang
+                </button>
+            </div>
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="border-t border-zinc-900 bg-darkCard/50 mt-16 py-6 text-center text-xs text-zinc-500">
+        <p>&copy; 2026 KIWIISTORE.ID. All Rights Reserved. Crafted for Professional Kamufles.</p>
+    </footer>
+
+    <!-- MODAL INVOICE / NOTA POPUP -->
+    <div id="invoice-modal" class="fixed inset-0 bg-black/80 backdrop-blur-sm z-50 flex items-center justify-center hidden opacity-0 transition-opacity duration-300">
+        <div class="bg-darkCard border border-zinc-800 w-full max-w-md rounded-2xl p-6 shadow-2xl m-4 transform scale-95 transition-transform duration-300">
+            <div class="flex items-center justify-between border-b border-zinc-800 pb-4">
+                <h3 class="text-lg font-bold text-white"><i class="fa-solid fa-receipt text-brandLime mr-2"></i> Detail Tagihan</h3>
+                <button onclick="closeModal()" class="text-zinc-500 hover:text-white transition-colors"><i class="fa-solid fa-xmark text-xl"></i></button>
+            </div>
+            
+            <div class="py-4 flex flex-col gap-3 text-sm">
+                <div class="flex justify-between"><span class="text-zinc-400">Status Pesanan:</span><span class="bg-amber-500/10 text-amber-400 font-bold px-2 py-0.5 rounded text-xs">Menunggu Pembayaran</span></div>
+                <hr class="border-zinc-800 my-1">
+                <div class="flex justify-between"><span class="text-zinc-400">Game:</span><span id="modal-game" class="font-bold text-white">-</span></div>
+                <div class="flex justify-between"><span class="text-zinc-400">ID Akun:</span><span id="modal-id" class="font-bold text-white">-</span></div>
+                <div class="flex justify-between"><span class="text-zinc-400">Item:</span><span id="modal-item" class="font-bold text-brandLime">-</span></div>
+                <div class="flex justify-between"><span class="text-zinc-400">Metode Bayar:</span><span id="modal-method" class="font-bold text-white">-</span></div>
+                <hr class="border-zinc-800 my-1">
+                <div class="flex justify-between items-center"><span class="text-zinc-400">Total Harga:</span><span id="modal-total" class="text-xl font-black text-brandLime">-</span></div>
+            </div>
+
+            <div class="bg-zinc-950 border border-zinc-800 p-3 rounded-xl text-center text-xs text-zinc-400 mb-5">
+                <i class="fa-solid fa-circle-info text-brandLime mr-1"></i> Silakan transfer tepat sesuai nominal di atas untuk verifikasi otomatis.
+            </div>
+
+            <button onclick="alert('Simulasi Pembayaran Berhasil! Cuan mengalir, akun langsung masuk.')" class="w-full bg-brandLime hover:bg-brandNeon text-darkBg font-bold py-3 rounded-xl transition-colors font-bold">
+                Bayar Sekarang
+            </button>
+        </div>
+    </div>
+
+    <!-- JAVASCRIPT SYSTEM ENGINE -->
+    <script>
+        // Database Data Game, Nominal & Harga
+        const gamesData = [
+            { id: 'ml', name: 'Mobile Legends', icon: 'fa-gamepad', items: [
+                { name: '86 Diamonds', price: 20000 },
+                { name: '172 Diamonds', price: 40000 },
+                { name: '257 Diamonds', price: 60000 },
+                { name: '706 Diamonds', price: 150000 }
+            ]},
+            { id: 'ff', name: 'Free Fire', icon: 'fa-fire', items: [
+                { name: '140 Diamonds', price: 19000 },
+                { name: '355 Diamonds', price: 45000 },
+                { name: '720 Diamonds', price: 90000 }
+            ]},
+            { id: 'pubg', name: 'PUBG Mobile', icon: 'fa-gun', items: [
+                { name: '60 UC', price: 15000 },
+                { name: '325 UC', price: 70000 },
+                { name: '660 UC', price: 140000 }
+            ]},
+            { id: 'genshin', name: 'Genshin Impact', icon: 'fa-wand-magic-sparkles', items: [
+                { name: '60 Genesis Crystal', price: 16000 },
+                { name: '300+30 Crystal', price: 79000 },
+                { name: 'Blessing of the Welkin Moon', price: 79000 }
+            ]}
+        ];
+
+        const paymentMethods = [
+            { id: 'qris', name: 'QRIS All E-Wallet', image: 'fa-qrcode' },
+            { id: 'dana', name: 'DANA', image: 'fa-wallet' },
+            { id: 'ovo', name: 'OVO', image: 'fa-wallet' }
+        ];
+
+        // State Management
+        let selectedGame = gamesData[0];
+        let selectedItem = null;
+        let selectedPayment = null;
+
+        // Format Number to Rupiah
+        function formatRupiah(num) {
+            return 'Rp ' + num.toLocaleString('id-ID');
+        }
+
+        // Render Game List
+        function renderGames() {
+            const container = document.getElementById('game-container');
+            container.innerHTML = gamesData.map(game => `
+                <button onclick="selectGame('${game.id}')" id="btn-game-${game.id}" class="game-btn border border-zinc-800 bg-zinc-900/50 hover:border-brandLime rounded-xl p-3 flex flex-col items-center gap-2 text-center transition-all">
+                    <i class="fa-solid ${game.icon} text-xl text-zinc-500"></i>
+                    <span class="text-xs font-bold text-zinc-300">${game.name}</span>
+                </button>
+            `).join('');
+        }
+
+        // Action Select Game
+        function selectGame(gameId) {
+            selectedGame = gamesData.find(g => g.id === gameId);
+            document.getElementById('selected-game-label').innerText = selectedGame.name;
+            
+            // Highlight active game
+            document.querySelectorAll('.game-btn').forEach(btn => btn.classList.remove('border-brandLime', 'bg-brandLime/5'));
+            document.getElementById(`btn-game-${gameId}`).classList.add('border-brandLime', 'bg-brandLime/5');
+            document.getElementById(`btn-game-${gameId}`).querySelector('i').classList.replace('text-zinc-500', 'text-brandLime');
+            
+            selectedItem = null;
+            updateCheckoutDisplay();
+            renderNominals();
+        }
+
+        // Render Nominal Items
+        function renderNominals() {
+            const container = document.getElementById('nominal-container');
+            container.innerHTML = selectedGame.items.map((item, idx) => `
+                <button onclick="selectItem(${idx}, ${item.price}, '${item.name}')" id="btn-item-${idx}" class="nominal-btn border border-zinc-800 bg-zinc-900/50 hover:border-brandLime rounded-xl p-4 text-left transition-all flex flex-col justify-between h-20">
+                    <div class="text-xs font-extrabold text-white">${item.name}</div>
+                    <div class="text-xs font-bold text-brandLime">${formatRupiah(item.price)}</div>
+                </button>
+            `).join('');
+        }
+
+        function selectItem(idx, price, name) {
+            selectedItem = { idx, price, name };
+            document.querySelectorAll('.nominal-btn').forEach(btn => btn.classList.remove('border-brandLime', 'bg-brandLime/5'));
+            document.getElementById(`btn-item-${idx}`).classList.add('border-brandLime', 'bg-brandLime/5');
+            updateCheckoutDisplay();
+        }
+
+        // Render Payment Methods
+        function renderPayments() {
+            const container = document.getElementById('payment-container');
+            container.innerHTML = paymentMethods.map(pay => `
+                <button onclick="selectPayment('${pay.id}')" id="btn-pay-${pay.id}" class="payment-btn border border-zinc-800 bg-zinc-900/50 hover:border-brandLime rounded-xl p-3 flex items-center gap-3 transition-all">
+                    <div class="w-8 h-8 rounded-lg bg-zinc-800 flex items-center justify-center text-zinc-400"><i class="fa-solid ${pay.image}"></i></div>
+                    <div class="text-left">
+                        <div class="text-xs font-bold text-white">${pay.name}</div>
+                        <div class="text-[10px] text-zinc-500">Verifikasi Otomatis</div>
+                    </div>
+                </button>
+            `).join('');
+        }
+
+        function selectPayment(payId) {
+            selectedPayment = paymentMethods.find(p => p.id === payId);
+            document.querySelectorAll('.payment-btn').forEach(btn => btn.classList.remove('border-brandLime', 'bg-brandLime/5'));
+            document.getElementById(`btn-pay-${payId}`).classList.add('border-brandLime', 'bg-brandLime/5');
+        }
+
+        function updateCheckoutDisplay() {
+            const total = selectedItem ? selectedItem.price : 0;
+            document.getElementById('total-checkout-display').innerText = formatRupiah(total);
+        }
+
+        // Handle Checkout Logic
+        function handleCheckout() {
+            const userId = document.getElementById('user-id').value.trim();
+            const zoneId = document.getElementById('zone-id').value.trim();
+
+            if (!userId) {
+                alert('Eitss, User ID nya diisi dulu dong, Lek!');
+                return;
+            }
+            if (!selectedItem) {
+                alert('Pilih item nominal dulu baru bisa transaksi, Bujang.');
+                return;
+            }
+            if (!selectedPayment) {
+                alert('Metode pembayarannya jangan lupa diklik dulu.');
+                return;
+            }
+
+            // Populate Modal Data
+            document.getElementById('modal-game').innerText = selectedGame.name;
+            document.getElementById('modal-id').innerText = zoneId ? `${userId} (${zoneId})` : userId;
+            document.getElementById('modal-item').innerText = selectedItem.name;
+            document.getElementById('modal-method').innerText = selectedPayment.name;
+            document.getElementById('modal-total').innerText = formatRupiah(selectedItem.price);
+
+            // Open Modal
+            const modal = document.getElementById('invoice-modal');
+            modal.classList.remove('hidden');
+            setTimeout(() => {
+                modal.classList.remove('opacity-0');
+                modal.querySelector('div').classList.remove('scale-95');
+            }, 50);
+        }
+
+        function closeModal() {
+            const modal = document.getElementById('invoice-modal');
+            modal.classList.add('opacity-0');
+            modal.querySelector('div').classList.add('scale-95');
+            setTimeout(() => {
+                modal.classList.add('hidden');
+            }, 300);
+        }
+
+        // Initialize App
+        window.onload = () => {
+            renderGames();
+            selectGame('ml'); // Default active game
+            renderPayments();
+        }
+    </script>
+</body>
+</html>
